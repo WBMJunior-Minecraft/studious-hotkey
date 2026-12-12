@@ -29,4 +29,4 @@ It should be. See [UPSTREAM.md](UPSTREAM.md) for the suggestion sent to the Stud
 
 ## License
 
-MIT.
+LGPL-3.0-only. See [LICENSE.md](LICENSE.md) and [COPYING](COPYING). By Wesley and Claude.
